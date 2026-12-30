@@ -1,0 +1,17 @@
+.env*
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+*.pyc
+*.mp4
+*.log
+workspace/
+.pocketstudio/
+.ipynb_checkpoints/
+*.jsonl
